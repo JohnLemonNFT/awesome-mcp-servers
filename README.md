@@ -483,6 +483,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > E-Commerce platforms.
 
+- <img src="https://joingiftback.com/favicon.ico" height="14" alt="GiftBack Logo" /> **[GiftBack](https://joingiftback.com/ai)**<sup><sup>⭐</sup></sup> - Free, no-auth hosted Streamable HTTP MCP server (`https://joingiftback.com/api/mcp`, 14 tools, 6 prompts) for universal baby and wedding registries, US wedding cash-fund fee comparison, birthday wishlists, Secret Santa draws, online White Elephant games, and budget-filtered gift search. Open registry datasets and manifest at [JohnLemonNFT/giftback-open-data](https://github.com/JohnLemonNFT/giftback-open-data).
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
 
